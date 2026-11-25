@@ -1,0 +1,8 @@
+[
+ {
+  "url": "https://raw.githubusercontent.com/NSGeophysics/GPRPy/master/gprpy/exampledata/GSSI/FILE____032.DZT",
+  "file": "FILE____032.DZT",
+  "license": "MIT (GPRPy, NSGeophysics/GPRPy)",
+  "note": "GSSI 400 MHz, 16-bit, 1 channel, 512 samples x 1040 traces, 48 ns window"
+ }
+]

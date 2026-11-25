@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.cmd text eol=crlf
+*.sgy binary
+*.SGY binary
+*.dzt binary
+*.DZT binary
+*.png binary
+*.zip binary

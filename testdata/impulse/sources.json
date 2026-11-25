@@ -1,0 +1,30 @@
+[
+ {
+  "url": "https://zenodo.org/api/records/18998532/files/GRUNA_V%C3%81GNER_2025_ZSV_MARTINICE_PV66_2_REPOSITORY.zip/content",
+  "member": "RAW_DATA_ImpulseRadar_Raptor45_noGPS/ZSV_Martinice_001_A01.iprb",
+  "file": "ZSV_Martinice_001_A01.iprb",
+  "license": "CC-BY-4.0 (Zenodo 18998532, Gruna & Vagner 2025)",
+  "note": "ImpulseRadar Raptor-45, 450 MHz, 16-bit, channel A01 of 8, no GPS"
+ },
+ {
+  "url": "https://zenodo.org/api/records/18998532/files/GRUNA_V%C3%81GNER_2025_ZSV_MARTINICE_PV66_2_REPOSITORY.zip/content",
+  "member": "RAW_DATA_ImpulseRadar_Raptor45_noGPS/ZSV_Martinice_001_A01.iprh",
+  "file": "ZSV_Martinice_001_A01.iprh",
+  "license": "CC-BY-4.0 (Zenodo 18998532, Gruna & Vagner 2025)",
+  "note": "ImpulseRadar Raptor-45, 450 MHz, 16-bit, channel A01 of 8, no GPS"
+ },
+ {
+  "url": "https://zenodo.org/api/records/18998532/files/GRUNA_V%C3%81GNER_2025_ZSV_MARTINICE_PV66_2_REPOSITORY.zip/content",
+  "member": "RAW_DATA_ImpulseRadar_Raptor45_noGPS/ZSV_Martinice_032_A01.iprb",
+  "file": "ZSV_Martinice_032_A01.iprb",
+  "license": "CC-BY-4.0 (Zenodo 18998532, Gruna & Vagner 2025)",
+  "note": "ImpulseRadar Raptor-45, 450 MHz, 16-bit, channel A01 of 8, no GPS"
+ },
+ {
+  "url": "https://zenodo.org/api/records/18998532/files/GRUNA_V%C3%81GNER_2025_ZSV_MARTINICE_PV66_2_REPOSITORY.zip/content",
+  "member": "RAW_DATA_ImpulseRadar_Raptor45_noGPS/ZSV_Martinice_032_A01.iprh",
+  "file": "ZSV_Martinice_032_A01.iprh",
+  "license": "CC-BY-4.0 (Zenodo 18998532, Gruna & Vagner 2025)",
+  "note": "ImpulseRadar Raptor-45, 450 MHz, 16-bit, channel A01 of 8, no GPS"
+ }
+]

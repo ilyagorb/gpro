@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="600 212 320 320">
+  <title>GPRo</title>
+  <defs><mask id="cut" maskUnits="userSpaceOnUse" x="0" y="0" width="1536" height="1024">
+    <rect width="1536" height="1024" fill="#fff"/>
+    <circle cx="680" cy="452" r="37" fill="#000"/><circle cx="840" cy="452" r="37" fill="#000"/>
+  </mask></defs>
+  <rect x="600.0" y="212.0" width="320" height="320" rx="64" fill="#111"/>
+  <g fill="#f6a635">
+    <g mask="url(#cut)">
+      <path d="M660.0 402.0 L854.0 402.0 L872.0 420.0 L872.0 446.0 L866.0 452.0 L654.0 452.0 L648.0 446.0 L648.0 414.0 Z"/><path d="M684.0 402.0 L691.0 388.0 L715.0 388.0 L722.0 402.0 Z"/>
+      <g transform="translate(703 395) rotate(-126)"><path d="M-10 -10 L128 -10 L128 10 L-10 10 Z"/></g>
+      <g transform="translate(627.8 291.5) rotate(-102)"><path d="M0 -10 L28 -10 L34 -4 L34 4 L28 10 L0 10 Z"/></g>
+      <circle cx="627.8" cy="291.5" r="10"/>
+    </g>
+    <path fill-rule="evenodd" d="M652 452 a28 28 0 1 0 56 0 a28 28 0 1 0 -56 0 ZM668 452 a12 12 0 1 0 24 0 a12 12 0 1 0 -24 0 ZM812 452 a28 28 0 1 0 56 0 a28 28 0 1 0 -56 0 ZM828 452 a12 12 0 1 0 24 0 a12 12 0 1 0 -24 0 Z"/>
+    <path d="M618.0 482.0 L888.0 482.0 L888.0 494.0 L618.0 494.0 Z"/>
+  </g>
+</svg>

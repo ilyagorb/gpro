@@ -1,0 +1,35 @@
+[project]
+name = "gpro"
+version = "0.1.0"
+description = "Process ground-penetrating radar data with NumPy and SciPy"
+readme = "README.md"
+license = "GPL-3.0-or-later"
+requires-python = ">=3.10"
+keywords = ["ground-penetrating radar", "GPR", "geophysics", "signal processing"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Physics",
+]
+dependencies = ["numpy>=1.26", "scipy>=1.12"]
+
+[project.urls]
+Homepage = "https://ilyagorb.github.io/gpro/"
+Source = "https://github.com/ilyagorb/gpro"
+
+[project.optional-dependencies]
+plot = ["matplotlib>=3.8"]          # used by exported workflow scripts
+gprmax = ["h5py"]                   # reading gprMax .out files
+test = ["pytest>=8", "h5py", "matplotlib>=3.8"]
+
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["gpro*"]
+
+[tool.setuptools.package-data]
+gpro = ["theory/*.md", "theory/basics/*.md"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

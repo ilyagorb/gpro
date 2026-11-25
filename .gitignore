@@ -1,0 +1,36 @@
+# web
+node_modules/
+web/dist/
+
+# python
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.venv/
+build/
+
+# field data: keep it out of the repository unless it is meant to be shared
+*.DT1
+*.dt1
+*.HD
+*.hd
+*.sgy
+*.SGY
+*.segy
+!web/public/example/*.DT1
+!web/public/example/*.HD
+*.gpro.zip
+
+# editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# third-party GPR test files: listed in testdata/*/sources.json, fetched by
+# testdata/fetch.py, never committed
+testdata/**
+!testdata/**/
+!testdata/*.md
+!testdata/*.py
+!testdata/**/sources.json

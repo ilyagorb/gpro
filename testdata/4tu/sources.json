@@ -1,0 +1,30 @@
+[
+ {
+  "url": "https://data.4tu.nl/file/96303227-5886-41c9-8607-70fdd2cfe7c1/1b546de8-ed28-4e80-a69b-270787115e44",
+  "member": "01/01.3/Radargrams/Path3.sgy",
+  "file": "01.3/Path3.sgy",
+  "license": "CC0 (4TU.ResearchData, ter Huurne 2023, doi:10.4121/96303227-5886-41c9-8607-70fdd2cfe7c1)",
+  "note": "SEG-Y, 500 MHz air-launched antenna, 512 samples, utility survey in the Netherlands"
+ },
+ {
+  "url": "https://data.4tu.nl/file/96303227-5886-41c9-8607-70fdd2cfe7c1/1b546de8-ed28-4e80-a69b-270787115e44",
+  "member": "01/01.6/Radargrams/Path4.sgy",
+  "file": "01.6/Path4.sgy",
+  "license": "CC0 (4TU.ResearchData, ter Huurne 2023)",
+  "note": "SEG-Y, 500 MHz air-launched antenna, 512 samples"
+ },
+ {
+  "url": "https://data.4tu.nl/file/96303227-5886-41c9-8607-70fdd2cfe7c1/1b546de8-ed28-4e80-a69b-270787115e44",
+  "member": "01/01.6/Radargrams/Path5.sgy",
+  "file": "01.6/Path5.sgy",
+  "license": "CC0 (4TU.ResearchData, ter Huurne 2023)",
+  "note": "SEG-Y, 500 MHz air-launched antenna, 512 samples"
+ },
+ {
+  "url": "https://data.4tu.nl/file/96303227-5886-41c9-8607-70fdd2cfe7c1/9f6e8702-4ec6-41e0-b4d9-12512c3f14fa",
+  "member": "08/08.5/Radargrams/Path2.sgy",
+  "file": "08.5/Path2.sgy",
+  "license": "CC0 (4TU.ResearchData, ter Huurne 2023)",
+  "note": "SEG-Y, 500 MHz air-launched antenna, 512 samples"
+ }
+]

@@ -1,0 +1,23 @@
+[
+ {
+  "url": "https://zenodo.org/api/records/14637589/files/Data%20Set.zip/content",
+  "member": "rebar/yangben.MIS/180124AA.ZON/LID10002.dt",
+  "file": "rebar_LID10002.dt",
+  "license": "CC-BY-4.0 (Zenodo 14637589, Guangzhou University GPR dataset)",
+  "note": "IDS GeoRadar 2600 MHz, rebar scan, 52 sweeps x 512 samples. The zip is 3.8 GB: fetch.py reads only this member."
+ },
+ {
+  "url": "https://zenodo.org/api/records/14637589/files/Data%20Set.zip/content",
+  "member": "pipe/1030.MIS/190320AA.ZON/LID10005.dt",
+  "file": "pipe_LID10005.dt",
+  "license": "CC-BY-4.0 (Zenodo 14637589)",
+  "note": "IDS GeoRadar 400 MHz, buried pipe, 69 sweeps x 512 samples"
+ },
+ {
+  "url": "https://zenodo.org/api/records/14637589/files/Data%20Set.zip/content",
+  "member": "pipe/1030.MIS/190118AC.ZON/LID10028.dt",
+  "file": "pipe_LID10028.dt",
+  "license": "CC-BY-4.0 (Zenodo 14637589)",
+  "note": "IDS GeoRadar 400 MHz, buried pipe"
+ }
+]

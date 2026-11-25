@@ -1,0 +1,25 @@
+1234
+Data Collected with pE PRO (2003-00173-04) 
+2026-05-12 
+NUMBER OF TRACES   = 165 
+NUMBER OF PTS/TRC  = 250 
+TIMEZERO AT POINT  = 28.38 
+TOTAL TIME WINDOW  = 50.000 
+STARTING POSITION  = 0.0000 
+FINAL POSITION     = 3.2800 
+STEP SIZE USED     = 0.0200 
+POSITION UNITS     = m 
+NOMINAL FREQUENCY  = 500.00 
+ANTENNA SEPARATION = 0.2300 
+PULSER VOLTAGE (V) = 180 
+NUMBER OF STACKS   = 4 
+SURVEY MODE        = Reflection 
+ODOMETER CAL (t/m) = 1000.000000 
+STACKING TYPE      = F1, P4, DynaQ OFF 
+DVL Serial#        = 0000-4807-0021
+Control Mod Serial#= 0022-4800-0011
+Transmitter Serial#= 0032-4230-0008
+Receiver Serial#   = 0031-4684-0002
+Start DVL Battery  = 12.20V
+Start Rx Battery   = 11.91V
+Start Tx Battery   = 11.71V 0.00 V

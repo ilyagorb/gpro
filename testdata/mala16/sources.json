@@ -1,0 +1,30 @@
+[
+ {
+  "url": "https://zenodo.org/api/records/6856164/files/GPR_Longyearbreen_20180401.zip/content",
+  "member": "LONGYR_0001_A1.rd3",
+  "file": "LONGYR_0001_A1.rd3",
+  "license": "CC-BY-4.0 (Zenodo 6856164, GPR snow depth survey over Svalbard glaciers)",
+  "note": "MALA ProEx 800 MHz, 16-bit, 1024 samples x 4328 traces"
+ },
+ {
+  "url": "https://zenodo.org/api/records/6856164/files/GPR_Longyearbreen_20180401.zip/content",
+  "member": "LONGYR_0001_A1.rad",
+  "file": "LONGYR_0001_A1.rad",
+  "license": "CC-BY-4.0 (Zenodo 6856164, GPR snow depth survey over Svalbard glaciers)",
+  "note": "MALA ProEx 800 MHz, 16-bit, 1024 samples x 4328 traces"
+ },
+ {
+  "url": "https://zenodo.org/api/records/6856164/files/GPR_Longyearbreen_20180401.zip/content",
+  "member": "LONGYR_0001_A1.cor",
+  "file": "LONGYR_0001_A1.cor",
+  "license": "CC-BY-4.0 (Zenodo 6856164, GPR snow depth survey over Svalbard glaciers)",
+  "note": "MALA ProEx 800 MHz, 16-bit, 1024 samples x 4328 traces"
+ },
+ {
+  "url": "https://zenodo.org/api/records/6856164/files/GPR_Longyearbreen_20180401.zip/content",
+  "member": "LONGYR_0001_A1.mrk",
+  "file": "LONGYR_0001_A1.mrk",
+  "license": "CC-BY-4.0 (Zenodo 6856164, GPR snow depth survey over Svalbard glaciers)",
+  "note": "MALA ProEx 800 MHz, 16-bit, 1024 samples x 4328 traces"
+ }
+]

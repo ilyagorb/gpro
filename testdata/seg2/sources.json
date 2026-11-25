@@ -1,0 +1,15 @@
+[
+ {
+  "url": "https://raw.githubusercontent.com/obspy/obspy/master/obspy/io/seg2/tests/data/20180307_031245000.0.seg2",
+  "file": "20180307_031245000.0.seg2",
+  "license": "LGPL-3.0 (ObsPy test data)",
+  "note": "Seismic SEG-2 (not GPR), Geometrics SmartSeis, 20-bit float samples, 1 trace x 2048 samples"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/obspy/obspy/master/obspy/io/seg2/tests/data/20130107_103041000.CET.3c.cont.0.seg2.gz",
+  "gunzip": true,
+  "file": "20130107_103041000.CET.3c.cont.0.seg2",
+  "license": "LGPL-3.0 (ObsPy test data)",
+  "note": "Seismic SEG-2 (not GPR), DMT VIPA, int32 samples, 3 traces x 2000 samples"
+ }
+]

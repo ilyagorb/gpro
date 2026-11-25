@@ -1,0 +1,155 @@
+@import "tailwindcss";
+@import "katex/dist/katex.min.css";
+
+/* Warm, washed-out dark with natural amber and orange. Canvas and SVG drawing
+   reads the same values from lib/theme.ts. */
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, "Cascadia Code", Consolas, monospace;
+
+  --color-bg: #0d0c0a;
+  --color-well: #090807;
+  --color-panel: #14120f;
+  --color-raised: #1a1713;
+  --color-raised-hi: #231e17;
+  --color-hover: #241f19;
+  --color-line: #2e2921;
+  --color-faint: #6c6457;
+  --color-muted: #a1978a;
+  --color-soft: #cdc4b5;
+  --color-ink: #ece6da;
+  --color-accent: #e8a33d;
+  --color-accent-hi: #f4ba58;
+  --color-accent-lo: #9a6b28;
+  --color-accent-ink: #1c1407;
+  --color-ember: #dd6d32;
+  --color-danger: #e6694f;
+}
+
+@layer base {
+  /* Everything is sized in rem, so this one value scales the whole app with
+     the screen: about 16px on a 1366px laptop, 17.5px at 1920px, 19px on wide
+     screens. Nobody should need to change the browser zoom. */
+  html {
+    font-size: clamp(15.5px, 0.3vw + 11.8px, 19px);
+  }
+  html,
+  body,
+  #root {
+    min-height: 100%;
+  }
+  button:not(:disabled),
+  [role="button"]:not([aria-disabled="true"]) {
+    cursor: pointer;
+  }
+  body {
+    background: var(--color-bg);
+    color: var(--color-ink);
+    font-feature-settings: "tnum";
+    @apply antialiased;
+  }
+  input[type="number"],
+  input[type="text"],
+  select,
+  textarea {
+    @apply rounded border border-line bg-well px-2 py-1 text-sm text-ink focus:border-accent-lo focus:outline-none;
+  }
+  input[type="range"],
+  input[type="checkbox"] {
+    accent-color: var(--color-accent);
+  }
+  ::selection {
+    background: color-mix(in srgb, var(--color-accent) 35%, transparent);
+  }
+}
+
+@layer components {
+  .btn {
+    @apply inline-flex items-center justify-center gap-1.5 rounded border border-line bg-raised px-3 py-1.5 text-sm transition-colors hover:bg-hover disabled:cursor-not-allowed disabled:opacity-40;
+  }
+  .btn-primary {
+    @apply border-accent bg-accent font-medium text-accent-ink hover:border-accent-hi hover:bg-accent-hi;
+  }
+  /* a bare icon button (close, move up, collapse): use with a lucide icon */
+  .icon-btn {
+    @apply inline-flex items-center justify-center rounded p-1 text-muted transition-colors hover:bg-hover hover:text-ink disabled:cursor-not-allowed disabled:opacity-30;
+  }
+  .panel {
+    @apply rounded-lg border border-line bg-panel;
+  }
+  .label {
+    @apply text-xs tracking-wide text-muted uppercase;
+  }
+}
+
+/* rendered theory pages */
+.prose-theory {
+  @apply text-[13.5px] leading-relaxed text-soft;
+}
+.prose-theory h2 {
+  @apply mt-5 mb-2 text-sm font-semibold tracking-wide text-accent uppercase first:mt-0;
+}
+.prose-theory h3 {
+  @apply mt-4 mb-1.5 text-sm font-semibold text-ink;
+}
+.prose-theory p {
+  @apply my-2;
+}
+.prose-theory ul,
+.prose-theory ol {
+  @apply my-2 ml-5;
+}
+.prose-theory ul {
+  @apply list-disc;
+}
+.prose-theory ol {
+  @apply list-decimal;
+}
+.prose-theory table {
+  @apply my-3 w-full border-collapse text-[13px];
+}
+.prose-theory th {
+  @apply border-b border-line px-2 py-1 text-left font-semibold text-ink;
+}
+.prose-theory td {
+  @apply border-b border-line/50 px-2 py-1 align-top;
+}
+.prose-theory code {
+  @apply rounded bg-well px-1 py-0.5 font-mono text-[12px] text-accent-hi;
+}
+.prose-theory strong {
+  @apply text-ink;
+}
+.prose-theory blockquote {
+  @apply my-3 border-l-2 border-accent-lo pl-3 text-muted;
+}
+.prose-theory .katex-display {
+  @apply my-3 overflow-x-auto overflow-y-hidden py-1;
+}
+.prose-theory .katex {
+  @apply text-ink;
+}
+
+/* python code */
+.code-block .hljs-keyword,
+.code-block .hljs-built_in {
+  color: #e39a5c;
+}
+.code-block .hljs-string {
+  color: #b7c48a;
+}
+.code-block .hljs-comment {
+  color: #7a7062;
+  font-style: italic;
+}
+.code-block .hljs-number,
+.code-block .hljs-literal {
+  color: #f0c36a;
+}
+.code-block .hljs-title,
+.code-block .hljs-title.function_ {
+  color: #f4ba58;
+}
+.code-block .hljs-params {
+  color: #cdc4b5;
+}

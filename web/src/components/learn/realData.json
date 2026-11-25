@@ -1,0 +1,90 @@
+{
+  "fit-1": {
+    "file": "learn/fit-1.png",
+    "site": "01.6",
+    "line": "Path5",
+    "nx": 350,
+    "nt": 463,
+    "dx": 0.02,
+    "dt": 0.097,
+    "eps": 9,
+    "time_zero_ns": 0.58,
+    "hyperbolas": [
+      {
+        "x": 1.32,
+        "t": 17.1,
+        "v": 0.11,
+        "depth": 0.941,
+        "score": 0.562
+      },
+      {
+        "x": 4.84,
+        "t": 14.6,
+        "v": 0.085,
+        "depth": 0.62,
+        "score": 0.599
+      },
+      {
+        "x": 0.9,
+        "t": 26.7,
+        "v": 0.09,
+        "depth": 1.202,
+        "score": 0.443,
+        "truth": "A hole dug at this site found a 200 mm steel pipe at 1.20 m."
+      },
+      {
+        "x": 2.86,
+        "t": 20,
+        "wide": true
+      }
+    ]
+  },
+  "fit-2": {
+    "file": "learn/fit-2.png",
+    "site": "01.3",
+    "line": "Path3",
+    "nx": 350,
+    "nt": 463,
+    "dx": 0.02,
+    "dt": 0.097,
+    "eps": 9,
+    "time_zero_ns": 1.75,
+    "hyperbolas": [
+      {
+        "x": 2.2,
+        "t": 15.3,
+        "v": 0.105,
+        "depth": 0.803,
+        "score": 0.507,
+        "truth": "A hole dug at this site found two 150 mm steel pipes side by side at 0.80 m, so close together that they give one echo."
+      },
+      {
+        "x": 3.02,
+        "t": 8.1,
+        "v": 0.1125,
+        "depth": 0.456,
+        "score": 0.47
+      }
+    ]
+  },
+  "fit-3": {
+    "file": "learn/fit-3.png",
+    "site": "08.5",
+    "line": "Path2",
+    "nx": 300,
+    "nt": 459,
+    "dx": 0.02,
+    "dt": 0.098,
+    "eps": 12.17,
+    "time_zero_ns": 0,
+    "hyperbolas": [
+      {
+        "x": 0.96,
+        "t": 21.7,
+        "v": 0.1075,
+        "depth": 1.166,
+        "score": 0.636
+      }
+    ]
+  }
+}
