@@ -56,7 +56,7 @@ formats.write_path(data, info, "out/LINE01", "segy")     # writes out/LINE01.sgy
 |---|---|
 | `readers` | read Sensors & Software DT1 + HD and SEG-Y files |
 | `writers` | write DT1 + HD files |
-| `formats` | read and write the other formats (GSSI, MALA, ImpulseRadar, IDS, SEG-2, ASCII, ...) |
+| `formats` | read GSSI, MALA, ImpulseRadar, IDS, SEG-2, ASCII, and other supported formats; write formats that have a writer (DT1, SEG-Y, and ASCII) |
 | `filters` | the processing filters, one function each |
 | `catalog` | how the app shows each filter: label, setting ranges, theory page |
 | `pipeline` | run a list of steps, including custom Python steps |

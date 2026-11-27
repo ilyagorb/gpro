@@ -212,6 +212,10 @@ export default function Home() {
           <ConverterCard />
         </div>
       </main>
+
+      <footer className="relative mx-auto max-w-6xl px-4 pb-6 text-center text-xs text-faint sm:px-8">
+        © 2026 Ilya Gorbunov, University of Twente
+      </footer>
     </div>
   );
 }

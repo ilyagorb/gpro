@@ -13,7 +13,6 @@ browser, so there is nothing to install and the data never leaves the computer.
 - [Crash course](#crash-course)
 - [The Python package](#the-python-package)
 - [Development](#development)
-- [Publishing on GitHub Pages](#publishing-on-github-pages)
 - [Repository layout](#repository-layout)
 - [License](#license)
 
@@ -21,8 +20,9 @@ browser, so there is nothing to install and the data never leaves the computer.
 
 A project goes through five steps:
 
-1. **Setup**: load DT1 + HD (Sensors & Software) or SEG-Y lines and describe the survey layout:
-   single direction or a cross grid, origin, azimuth, line and trace spacing, zig-zag.
+1. **Setup**: load radargrams from DT1 + HD (Sensors & Software), SEG-Y or another supported GPR
+   format, and describe the survey layout: single direction or a cross grid, origin, azimuth, line and
+   trace spacing, zig-zag.
 2. **Process**: build a processing pipeline filter by filter (dewow, time-zero correction, trace
    averaging, background removal, spectral deconvolution, bandpass, notch, exponential gain, AGC, or
    your own Python), with raw / processed / stage / difference windows, a docked spectrum, a bandpass
@@ -108,8 +108,10 @@ data = background_removal(data)
 data = bandpass(data, dt, low_mhz=100, high_mhz=700)
 ```
 
-**Export → Processing workflow** in the app writes a single script with the file reader and every
-filter of the pipeline, with your settings, that needs nothing but NumPy, SciPy and Matplotlib.
+**Export → Processing workflow** in the app writes a single standalone script containing every filter
+of the pipeline and its settings. It needs NumPy, SciPy and Matplotlib. The generated reader supports
+DT1 and SEG-Y, so workflows made from other supported project formats should first convert the source
+line to DT1 or SEG-Y, or adapt the generated script to use `gpro.formats`.
 
 Install and module overview: [`python/README.md`](python/README.md).
 
@@ -146,13 +148,6 @@ files.
 How the pieces fit together, how to add a filter and the interface rules are in
 [CONTRIBUTING.md](CONTRIBUTING.md).
 
-## Publishing on GitHub Pages
-
-[`.github/workflows/pages.yml`](.github/workflows/pages.yml) runs the Python tests, builds the web app
-and publishes it on every push to `main` (pull requests are tested but not published). In the
-repository settings, under **Pages → Build and deployment → Source**, choose **GitHub Actions**. All
-links in the app are relative, so any repository name works.
-
 ## Repository layout
 
 ```
@@ -175,6 +170,8 @@ GPRo.cmd             Windows launcher: build and serve locally
 ```
 
 ## License
+
+© 2026 Ilya Gorbunov, University of Twente.
 
 GPRo is free software under the [GNU General Public License v3.0 or later](LICENSE).
 
